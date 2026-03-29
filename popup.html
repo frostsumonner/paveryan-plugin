@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        width: 220px;
+        padding: 12px;
+        margin: 0;
+      }
+      button {
+        width: 100%;
+        padding: 10px 12px;
+        cursor: pointer;
+        border: 0;
+        border-radius: 10px;
+        background: #111827;
+        color: white;
+        font-weight: 600;
+      }
+      button:active {
+        transform: translateY(1px);
+      }
+      .hint {
+        margin-top: 10px;
+        font-size: 12px;
+        color: #6b7280;
+        line-height: 1.35;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="toggle" type="button">Highlight page</button>
+    <div class="hint">Click to toggle a highlight outline on the current tab.</div>
+    <script src="popup.js"></script>
+  </body>
+</html>
+
